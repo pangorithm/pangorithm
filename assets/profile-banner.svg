@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">pangorithm: application to infrastructure to observation</title>
+  <desc id="desc">A connected path passes through an application window, layered infrastructure, and an observation signal.</desc>
+  <rect width="1200" height="300" rx="12" fill="#142d2b"/>
+  <path d="M0 242H1200M0 58H1200" stroke="#31524e" stroke-width="2"/>
+  <path d="M120 150H290C350 150 350 106 415 106H545C610 106 610 194 675 194H785C850 194 850 150 920 150H1080" fill="none" stroke="#b4d6bb" stroke-width="4"/>
+  <g fill="#142d2b" stroke="#e4efe0" stroke-width="4" stroke-linejoin="round">
+    <rect x="218" y="116" width="72" height="68" rx="5"/>
+    <path d="M218 133H290M229 125H233M241 125H245"/>
+    <path d="M555 76 615 106 555 136 495 106Z M495 126 555 156 615 126 M495 146 555 176 615 146"/>
+    <circle cx="920" cy="150" r="40"/>
+    <path d="M896 150H906L913 136 924 166 932 150H944"/>
+  </g>
+  <g fill="#e4efe0" font-family="system-ui, sans-serif" text-anchor="middle" font-size="19" letter-spacing="2">
+    <text x="254" y="222">APPLICATION</text>
+    <text x="555" y="222">INFRASTRUCTURE</text>
+    <text x="920" y="222">OBSERVATION</text>
+  </g>
+  <g fill="#b4d6bb"><circle cx="120" cy="150" r="6"/><circle cx="1080" cy="150" r="6"/></g>
+</svg>
