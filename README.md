@@ -71,12 +71,9 @@
 
 ## 알고리즘과 GitHub 활동
 
-<p align="center">
-  <a href="https://solved.ac/pangorithm"><img alt="pangorithm의 solved.ac 백준 티어" src="https://mazassumnida.wtf/api/v2/generate_badge?boj=pangorithm"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/pangorithm?tab=repositories"><img alt="pangorithm의 GitHub 통계" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pangorithm&theme=default"></a>
+<p align="center" class="cards">
+  <a href="https://solved.ac/pangorithm"><img height="140" alt="pangorithm의 solved.ac 백준 티어" src="https://mazassumnida.wtf/api/v2/generate_badge?boj=pangorithm"></a>
+  <a href="https://github.com/pangorithm?tab=repositories"><img height="140" alt="pangorithm의 GitHub 통계" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pangorithm&theme=default"></a>
 </p>
 
 [![pangorithm의 GitHub 기여 기록을 그린 3D 그래프](./profile-3d-contrib/profile-gitblock.svg)](https://github.com/pangorithm?tab=overview)
