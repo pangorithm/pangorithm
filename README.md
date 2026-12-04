@@ -68,7 +68,7 @@
 | Rust 백엔드·실시간 통신 | Axum·gRPC·WebSocket 서버, 게임 이벤트 처리 |
 | 데이터 검증 | 시세·추첨 기록을 모아 전략을 재생·비교하는 데몬 |
 | 셀프 호스팅·로컬 AI | Podman 홈 서버, llama.cpp·Qwen, OpenClaw·Obsidian 리서치 기록 |
-| 웹 풀스택 | React·Koa 커뮤니티, 교육 과정 SNS 팀장 |
+| 웹 풀스택 | React·Koa 커뮤니티, 교육 과정 중 SNS 프로젝트 팀장 |
 
 ## 알고리즘과 GitHub 활동
 
