@@ -51,27 +51,25 @@
 
 ## 해온 일
 
-응용 서비스 개발에서 시작해 DB 도구, 서버 자동화, 관측, 컨테이너 플랫폼까지 운영 전반으로 일을 넓혀 왔습니다. 2026년부터는 설계와 판단은 제가 맡고, 구현과 조사는 AI 에이전트에게 맡기는 방식으로 일합니다.
-
 | 분야 | 한 일 |
 | --- | --- |
-| 응용 개발 · 2024~2025 | 진료 관리 솔루션의 예약 API와 본인부담금 산정 로직을 개발하고 고쳤습니다. |
-| DB 운영 도구 · 2024~2026 | 여러 DB에 변경을 한 번에 적용하는 도구, 시험 DB 자동 구성, 서버별 DB 접속정보 자동 생성을 만들었습니다. |
-| 서버 표준화·보안 · 2025~2026 | 서버 **527대**를 Ansible로 표준화하고, 정보보호 인증에 필요한 조치와 증적 수집을 자동화했습니다. |
-| 관측 · 2026 | 통합 모니터링을 설계해 알림 규칙 배포를 **29초 → 1초**로 줄이고, 발송 집계가 **3.8~10.4%** 부풀던 오류를 바로잡았습니다. MCP로 지표를 묻는 메신저 봇도 만들었습니다. |
-| 컨테이너 플랫폼 · 2026 | Kubernetes를 구축해 레거시 서비스를 옮기고, 응용 서비스를 같은 구조로 찍어 내는 템플릿과 배포 경로를 정리했습니다. |
-| AI 운영 · 2026 | 운영 에이전트 지침을 직접 써서 조회·진단·계획은 AI가, 승인과 결정은 제가 합니다. 이 방식으로 장애 **14건**의 원인을 찾아 복구했습니다. |
+| 응용 개발 | 진료 관리 솔루션 예약 API·본인부담금 로직 |
+| DB 운영 도구 | 다중 DB 일괄 변경, 시험 DB·접속정보 자동화 |
+| 서버 표준화·보안 | 서버 **527대** Ansible 표준화, 정보보호 인증 자동화 |
+| 관측 | 통합 모니터링, 알림 배포 **29초 → 1초**, MCP 지표 봇 |
+| 컨테이너 플랫폼 | Kubernetes 구축, 레거시 이관, 서비스 템플릿 |
+| AI 운영 | AI 에이전트로 조회·진단, 변경은 직접 승인 |
 
 ## 개인·교육 프로젝트
 
 | 프로젝트 | 해본 일 |
 | --- | --- |
-| 별무리 · 개인 | 소모임 앱의 Tauri·Solid 화면과 Rust 백엔드 설계 |
-| [데스크톱 게임 템플릿](https://github.com/pangorithm/TSP-template) · 개인 | TypeScript·Phaser 게임 화면을 Tauri 앱에 통합 |
-| 홈 AI 서버 · 개인 | Ollama에서 DeepSeek를 실행하고 Open WebUI 연결 |
-| Minecraft Bedrock · 개인 | [JavaScript 프록시](https://github.com/pangorithm/BDS-proxy)와 [Rust·gRPC 이벤트 처리](https://github.com/pangorithm/BDS-gRPC). 현재 운영 중단 |
-| [웹 커뮤니티](https://github.com/pangorithm/MFWP) · 개인 | React·Redux 화면과 Koa·Socket.io 백엔드 구현 |
-| [실시간 채팅·알림 SNS](https://github.com/NC7-1st-TeamProject-1st-Team/2nd-sns-notification-system) · 교육 | 팀장으로 API·데이터 모델 설계, 웹 푸시·채팅 번역 구현 |
+| 별무리 · 개인 | Tauri·Solid 소모임 앱, Rust 백엔드 |
+| [게임 템플릿](https://github.com/pangorithm/TSP-template) · 개인 | Tauri·Phaser 게임 기반 |
+| 홈 AI 서버 · 개인 | llama.cpp·Qwen, OpenClaw·Obsidian 리서치 기록 |
+| Minecraft Bedrock · 개인 | [JS 프록시](https://github.com/pangorithm/BDS-proxy)·[Rust gRPC](https://github.com/pangorithm/BDS-gRPC), 현재 운영 중단 |
+| [웹 커뮤니티](https://github.com/pangorithm/MFWP) · 개인 | React·Koa·Socket.io |
+| [채팅·알림 SNS](https://github.com/NC7-1st-TeamProject-1st-Team/2nd-sns-notification-system) · 교육 | 팀장, API 설계·웹 푸시 |
 
 ## 알고리즘과 GitHub 활동
 
