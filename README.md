@@ -64,7 +64,7 @@
 
 | 프로젝트 | 해본 일 |
 | --- | --- |
-| 별무리 · 개인 | Tauri·Solid 소모임 앱, Rust 백엔드 |
+| Aire · 개인 | Tauri·Solid 소그룹 메신저, Rust gRPC 백엔드 |
 | [게임 템플릿](https://github.com/pangorithm/TSP-template) · 개인 | Tauri·Phaser 게임 기반 |
 | 홈 AI 서버 · 개인 | llama.cpp·Qwen, OpenClaw·Obsidian 리서치 기록 |
 | Minecraft Bedrock · 개인 | [JS 프록시](https://github.com/pangorithm/BDS-proxy)·[Rust gRPC](https://github.com/pangorithm/BDS-gRPC), 현재 운영 중단 |
