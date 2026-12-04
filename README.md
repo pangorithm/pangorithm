@@ -9,15 +9,17 @@
   <a href="https://github.com/pangorithm"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=GitHub&logoColor=white"></a>
   <a href="https://dewtide.tistory.com/"><img alt="기술 블로그" src="https://img.shields.io/badge/Blog-000000?style=flat&logo=tistory&logoColor=white"></a>
   <a href="mailto:phs559800@gmail.com"><img alt="이메일" src="https://img.shields.io/badge/Mail-EA4335?style=flat&logo=Gmail&logoColor=white"></a>
-  <a href="https://hits.sh/github.com/pangorithm/"><img alt="방문 수" src="https://hits.sh/github.com/pangorithm.svg?label=hits&color=555555"></a>
 </p>
 
 ## 🛠 기술 스택
 
 <table class="tech-stack">
 <tbody>
-<tr><th scope="rowgroup">개발</th><th scope="row">언어</th><td>
-<img alt="JavaScript" src="./assets/stack/javascript.svg"> <img alt="TypeScript" src="./assets/stack/typescript.svg"> <img alt="Rust" src="./assets/stack/rust.svg"> <img alt="Go" src="./assets/stack/go.svg"> <img alt="Python" src="./assets/stack/python.svg"> <img alt="Bash" src="./assets/stack/bash.svg">
+<tr><th scope="rowgroup" rowspan="2">개발</th><th scope="row">직접 작성</th><td>
+<img alt="JavaScript" src="./assets/stack/javascript.svg"> <img alt="TypeScript" src="./assets/stack/typescript.svg">
+</td></tr>
+<tr><th scope="row">AI와 개발·코드 검토</th><td>
+<img alt="Rust" src="./assets/stack/rust.svg"> <img alt="Go" src="./assets/stack/go.svg"> <img alt="Python" src="./assets/stack/python.svg"> <img alt="Bash" src="./assets/stack/bash.svg">
 </td></tr>
 </tbody>
 <tbody>
