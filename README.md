@@ -65,7 +65,7 @@
 | 별무리 · 개인 | 소모임 앱의 Tauri·Solid 화면과 Rust 백엔드 설계 |
 | [데스크톱 게임 템플릿](https://github.com/pangorithm/TSP-template) · 개인 | TypeScript·Phaser 게임 화면을 Tauri 앱에 통합 |
 | 홈 AI 서버 · 개인 | Ollama에서 DeepSeek를 실행하고 Open WebUI 연결 |
-| Minecraft Bedrock · 개인 | [JavaScript 프록시](https://github.com/pangorithm/BDS-proxy)와 [Rust·gRPC 이벤트 처리](https://github.com/pangorithm/BDS-gRPC). 게임 업데이트 주기에 맞추기 어려워 운영 중단 |
+| Minecraft Bedrock · 개인 | [JavaScript 프록시](https://github.com/pangorithm/BDS-proxy)와 [Rust·gRPC 이벤트 처리](https://github.com/pangorithm/BDS-gRPC). 현재 운영 중단 |
 | [웹 커뮤니티](https://github.com/pangorithm/MFWP) · 개인 | React·Redux 화면과 Koa·Socket.io 백엔드 구현 |
 | [실시간 채팅·알림 SNS](https://github.com/NC7-1st-TeamProject-1st-Team/2nd-sns-notification-system) · 교육 | 팀장으로 API·데이터 모델 설계, 웹 푸시·채팅 번역 구현 |
 
