@@ -18,10 +18,10 @@
 <table class="tech-stack">
 <tbody>
 <tr><th scope="rowgroup" rowspan="2">개발</th><th scope="row">직접 작성</th><td>
-<img alt="JavaScript" src="./assets/stack/javascript.svg"> <img alt="TypeScript" src="./assets/stack/typescript.svg">
+<img alt="JavaScript" src="./assets/stack/javascript.svg"> <img alt="TypeScript" src="./assets/stack/typescript.svg"> <img alt="Rust" src="./assets/stack/rust.svg">
 </td></tr>
 <tr><th scope="row">AI와 개발·코드 검토</th><td>
-<img alt="Rust" src="./assets/stack/rust.svg"> <img alt="Go" src="./assets/stack/go.svg"> <img alt="Python" src="./assets/stack/python.svg"> <img alt="Bash" src="./assets/stack/bash.svg">
+<img alt="Go" src="./assets/stack/go.svg"> <img alt="Python" src="./assets/stack/python.svg"> <img alt="Bash" src="./assets/stack/bash.svg">
 </td></tr>
 </tbody>
 <tbody>
