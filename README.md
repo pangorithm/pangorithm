@@ -60,16 +60,15 @@
 | 컨테이너 플랫폼 | Kubernetes 구축, 레거시 이관, 서비스 템플릿 |
 | AI 운영 | AI 에이전트로 조회·진단, 변경은 직접 승인 |
 
-## 개인·교육 프로젝트
+## 개인 개발 관심 분야
 
-| 프로젝트 | 해본 일 |
+| 분야 | 해본 것 |
 | --- | --- |
-| Aire · 개인 | Tauri·Solid 소그룹 메신저, Rust gRPC 백엔드 |
-| [게임 템플릿](https://github.com/pangorithm/TSP-template) · 개인 | Tauri·Phaser 게임 기반 |
-| 홈 AI 서버 · 개인 | llama.cpp·Qwen, OpenClaw·Obsidian 리서치 기록 |
-| Minecraft Bedrock · 개인 | [JS 프록시](https://github.com/pangorithm/BDS-proxy)·[Rust gRPC](https://github.com/pangorithm/BDS-gRPC), 현재 운영 중단 |
-| [웹 커뮤니티](https://github.com/pangorithm/MFWP) · 개인 | React·Koa·Socket.io |
-| [채팅·알림 SNS](https://github.com/NC7-1st-TeamProject-1st-Team/2nd-sns-notification-system) · 교육 | 팀장, API 설계·웹 푸시 |
+| 크로스플랫폼 앱 | Tauri·Solid로 [게임 템플릿](https://github.com/pangorithm/TSP-template)과 소그룹 메신저 |
+| Rust 백엔드·실시간 통신 | Axum·gRPC·WebSocket 서버, 게임 이벤트 처리 |
+| 데이터 검증 | 시세·추첨 기록을 모아 전략을 재생·비교하는 데몬 |
+| 셀프 호스팅·로컬 AI | Podman 홈 서버, llama.cpp·Qwen, OpenClaw·Obsidian 리서치 기록 |
+| 웹 풀스택 | React·Koa 커뮤니티, 교육 과정 SNS 팀장 |
 
 ## 알고리즘과 GitHub 활동
 
