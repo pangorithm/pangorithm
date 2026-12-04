@@ -4,10 +4,12 @@
 
 진료 예약 API를 개발하던 **DevOps 엔지니어**입니다. 지금은 온프레미스 서버를 자동화하고, 운영팀이 믿고 쓸 수 있는 지표와 AI 도구를 만듭니다.
 
-<p>
+<p class="badges">
   <a href="https://resume.pangorithm.xyz/resume/"><img alt="웹 이력서" src="https://img.shields.io/badge/Resume-0A66C2?style=flat&logo=readdotcv&logoColor=white"></a>
   <a href="https://github.com/pangorithm"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=GitHub&logoColor=white"></a>
+  <!-- 블로그는 관리하지 않아 숨김
   <a href="https://dewtide.tistory.com/"><img alt="기술 블로그" src="https://img.shields.io/badge/Blog-000000?style=flat&logo=tistory&logoColor=white"></a>
+  -->
   <a href="mailto:phs559800@gmail.com"><img alt="이메일" src="https://img.shields.io/badge/Mail-EA4335?style=flat&logo=Gmail&logoColor=white"></a>
 </p>
 

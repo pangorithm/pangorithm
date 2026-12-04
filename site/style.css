@@ -58,6 +58,7 @@ h2:has(+ .tech-stack) { margin-top: var(--space-4); }
 .tech-stack th, .tech-stack td { text-align: left; vertical-align: middle; padding: .55rem .75rem; border-bottom: 1px solid var(--rule); }
 .tech-stack th[scope="rowgroup"] { width: 15%; vertical-align: top; color: var(--accent); }
 .tech-stack th[scope="row"] { width: 18%; color: var(--muted); font-size: .9rem; }
+.badges img { display: inline-block; height: 20px; width: auto; margin: 0 .25rem .25rem 0; vertical-align: middle; }
 .tech-stack img { display: inline-block; height: 20px; width: auto; margin: .12rem .1rem .12rem 0; vertical-align: middle; }
 main > table:not(.tech-stack) { width: 100%; max-width: 82ch; border-collapse: collapse; }
 main > table:not(.tech-stack) :is(th, td) { padding: .65rem .5rem; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
