@@ -4,7 +4,13 @@
 
 진료 예약 API를 개발하던 **DevOps 엔지니어**입니다. 지금은 온프레미스 서버를 자동화하고, 운영팀이 믿고 쓸 수 있는 지표와 AI 도구를 만듭니다.
 
-[웹 이력서](https://resume.pangorithm.xyz/resume/) · [GitHub](https://github.com/pangorithm) · [기술 블로그](https://dewtide.tistory.com/) · [이메일](mailto:phs559800@gmail.com)
+<p>
+  <a href="https://resume.pangorithm.xyz/resume/"><img alt="웹 이력서" src="https://img.shields.io/badge/Resume-0A66C2?style=flat&logo=readdotcv&logoColor=white"></a>
+  <a href="https://github.com/pangorithm"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=GitHub&logoColor=white"></a>
+  <a href="https://dewtide.tistory.com/"><img alt="기술 블로그" src="https://img.shields.io/badge/Blog-000000?style=flat&logo=tistory&logoColor=white"></a>
+  <a href="mailto:phs559800@gmail.com"><img alt="이메일" src="https://img.shields.io/badge/Mail-EA4335?style=flat&logo=Gmail&logoColor=white"></a>
+  <a href="https://hits.sh/github.com/pangorithm/"><img alt="방문 수" src="https://hits.sh/github.com/pangorithm.svg?label=hits&color=555555"></a>
+</p>
 
 ## 🛠 기술 스택
 
@@ -61,6 +67,12 @@
 
 ## 알고리즘과 GitHub 활동
 
-[백준 문제 풀이 기록](https://solved.ac/pangorithm) · [공개 저장소](https://github.com/pangorithm?tab=repositories)
+<p align="center">
+  <a href="https://solved.ac/pangorithm"><img alt="pangorithm의 solved.ac 백준 티어" src="https://mazassumnida.wtf/api/v2/generate_badge?boj=pangorithm"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/pangorithm?tab=repositories"><img alt="pangorithm의 GitHub 통계" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pangorithm&theme=default"></a>
+</p>
 
 [![pangorithm의 GitHub 기여 기록을 그린 3D 그래프](./profile-3d-contrib/profile-gitblock.svg)](https://github.com/pangorithm?tab=overview)
