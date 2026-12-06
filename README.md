@@ -7,6 +7,7 @@
 <p class="badges">
   <a href="https://resume.pangorithm.xyz/resume/"><img alt="웹 이력서" src="https://img.shields.io/badge/Resume-0A66C2?style=flat&logo=readdotcv&logoColor=white"></a>
   <a href="https://github.com/pangorithm"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=GitHub&logoColor=white"></a>
+  <a href="https://github.com/pangorithm-org"><img alt="GitHub 조직 pangorithm-org" src="https://img.shields.io/badge/pangorithm--org-181717?style=flat&logo=GitHub&logoColor=white"></a>
   <!-- 블로그는 관리하지 않아 숨김
   <a href="https://dewtide.tistory.com/"><img alt="기술 블로그" src="https://img.shields.io/badge/Blog-000000?style=flat&logo=tistory&logoColor=white"></a>
   -->
@@ -64,7 +65,7 @@
 
 | 분야 | 해본 것 |
 | --- | --- |
-| 크로스플랫폼 앱 | Tauri·Solid로 [게임 템플릿](https://github.com/pangorithm/TSP-template)과 소그룹 메신저 |
+| 크로스플랫폼 앱 | Tauri·Solid로 [게임 템플릿](https://github.com/pangorithm/TSP-template)·소그룹 메신저, [조직](https://github.com/pangorithm-org)에서 운영하는 일정 공유 앱 |
 | Rust 백엔드·실시간 통신 | Axum·gRPC·WebSocket 서버, 게임 이벤트 처리 |
 | 데이터 검증 | 시세·추첨 기록을 모아 전략을 재생·비교하는 데몬 |
 | 셀프 호스팅·로컬 AI | Podman 홈 서버, llama.cpp·Qwen, OpenClaw·Obsidian 리서치 기록 |
